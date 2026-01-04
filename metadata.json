@@ -1,0 +1,5 @@
+{
+  "name": "Nebula Code",
+  "description": "A VS Code-style web editor with built-in multi-provider AI chat (Gemini, OpenAI, etc.) and context-aware coding assistance.",
+  "requestFramePermissions": []
+}
